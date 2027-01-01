@@ -1,0 +1,345 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Header and navigation */
+header {
+    background-color: rgb(188, 165, 138);
+    padding: 20px;
+    border-bottom: 5px solid rgb(169, 32, 32);
+    position: sticky;
+    top: 0;
+    z-index: 2000;
+}
+nav a {
+    text-decoration: none;
+    color: rgb(10, 10, 10);
+    font-weight: 200;
+    margin: 0 12px;
+}
+nav a:hover {
+    color: rgb(227, 15, 15);
+    text-decoration: underline;
+}
+
+/* Home hero */
+#hero-home {
+    background-image: url("../../images/banner.png");
+    background-position: center;
+    background-size: cover;
+    min-height: 450px;
+    padding: 55px 80px;
+}
+#hero-home h1 {
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+#hero-home h1 span {
+    color: rgb(222, 222, 37);
+}
+#hero-home p {
+    color: white;
+    max-width: 450px;
+    margin-bottom: 35px;
+}
+.hero-button a {
+    display: inline-block;
+    padding: 15px 30px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 6px;
+}
+#order-btn {
+    background-color: red;
+    color: wheat;
+    margin-right: 15px;
+}
+#menu-btn {
+    color: black;
+    background-color: beige;
+    border: 2px solid white;
+}
+
+/* Home page sections */
+#home {
+    background-color: rgb(217, 175, 95);
+    padding: 15px;
+    color: rgb(121, 32, 32);
+}
+#home mark {
+    background-color: rgb(221, 240, 240);
+    padding: 2px;
+    border-radius: 5px;
+}
+#home strong {
+    background-color: bisque;
+}
+#specialities {
+    background-color: rgb(230, 235, 211);
+    padding: 40px;
+    text-align: center;
+}
+#specialities ul,
+#specialities ol {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+#specialities li {
+    font-size: 17px;
+}
+#offers {
+    background: rgb(243, 222, 222);
+    padding: 40px;
+    text-align: center;
+    border: 2px solid orange;
+}
+#customer-notice {
+    background-color: rgb(200, 243, 243);
+    border-left: 5px solid orange;
+}
+#customer-notice h2 {
+    color: red;
+    padding: 25px;
+    margin: 20px;
+}
+#customer-notice span {
+    background-color: yellow;
+}
+#faq {
+    background-color: blanchedalmond;
+    padding: 50px;
+}
+#faq h2 {
+    color: red;
+    text-align: center;
+    margin-bottom: 20px;
+}
+#faq details {
+    background-color: white;
+    border: 2px solid rgb(237, 226, 226);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+#faq summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Menu page */
+#menu-hero {
+    text-align: center;
+    padding: 70px;
+}
+#menu-items div {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+#menu-items article {
+    background-color: white;
+    width: 280px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgb(100, 13, 13);
+}
+#menu-items article:hover {
+    transform: translateY(-10px);
+}
+
+/* About page */
+#about-hero {
+    background-color: bisque;
+    text-align: center;
+    padding: 50px 20px;
+}
+#story {
+    padding: 40px 20px;
+    text-align: center;
+}
+#story img {
+    max-width: 100%;
+    margin: 20px 0;
+}
+#chefs {
+    padding: 50px 30px;
+    text-align: center;
+}
+#chefs article {
+    display: inline-block;
+    vertical-align: top;
+    background-color: azure;
+    width: 320px;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgb(14, 179, 14);
+}
+#chefs img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+/* Contact and registration */
+#busines-hours {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 40px;
+}
+table {
+    width: 100%;
+}
+td {
+    padding: 20px;
+    border-bottom: 2px solid bisque;
+}
+#registration-form,
+#contact-form {
+    width: 90%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: beige;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rebeccapurple;
+}
+form h3 {
+    margin-top: 20px;
+}
+label {
+    font-weight: 700;
+}
+input,
+select,
+textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid gray;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+}
+input[type="submit"],
+input[type="reset"] {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+/* Cart page */
+#cart-hero {
+    background-color: rgb(221, 153, 28);
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+#cart-details {
+    background-color: antiquewhite;
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 20px;
+}
+#cart-details table {
+    text-align: center;
+}
+#cart-details table th {
+    padding: 20px;
+    border: 4px solid rgb(177, 92, 106);
+}
+#cart-details button {
+    padding: 10px 20px;
+    background-color: red;
+    color: aliceblue;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+/* Footer */
+footer {
+    background-color: black;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+footer p {
+    margin-bottom: 15px;
+}
+footer a {
+    color: wheat;
+    text-decoration: none;
+    margin: 0 8px;
+}
+footer a:hover {
+    color: orange;
+    text-decoration: underline;
+}
+#quick-links {
+    margin-bottom: 30px;
+}
+#quick-links ul {
+    display: inline-block;
+    text-align: left;
+    list-style: none;
+    padding: 0;
+}
+#quick-links li::before {
+    content: "•";
+    margin-right: 8px;
+}
+#quick-links a {
+    margin: 0;
+}
+#payment-method {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+#payment-method h3 {
+    width: 100%;
+}
+
+#menu-items div {
+    align-items: stretch;
+}
+
+#menu-items article.product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 280px;
+}
+
+#menu-items article.product img {
+    width: 220px;
+    height: 220px;
+    object-fit: contain;
+}
+
+#menu-items article.product button {
+    margin-top: auto;
+}

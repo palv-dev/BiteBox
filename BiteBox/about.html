@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us Page</title>
+    <link rel="stylesheet" href="Assets/CSS/js/style.css">
+    <style>
+        img {
+            margin: 20px 0;
+        }
+
+        #quick-links {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        #quick-links ul {
+            display: inline-block;
+            text-align: left;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        #quick-links li::before {
+            content: "•";
+            margin-right: 8px;
+        }
+
+        #footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+
+        #payment-method {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        #payment-method h3 {
+            width: 100%;
+        }
+
+        #payment-method img {
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <header id="header">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+    <hr>
+
+    <main id="main-content">
+        <section id="about-hero">
+            <h1>About BiteBox</h1>
+            <p>Serving happiness since 2025</p>
+        </section>
+        <hr>
+
+        <section id="story">
+            <h2>Our story</h2>
+            <article>
+                <img src="Assets/images/restaurant.webp" alt="BiteBox restaurant" width="500">
+                <h3>Every meal has a story</h3>
+            </article>
+        </section>
+
+        <section id="chefs">
+            <h2>Meet our chefs</h2>
+            <article id="chef-arjun">
+                <img src="Assets/images/Chef arjun.webp" alt="Chef Arjun" width="250">
+                <h3>Chef Arjun</h3>
+                <h4>Head Chef</h4>
+                <p>10+ years of experience in making Chinese and Italian food</p>
+            </article>
+            <article id="chef-neha">
+                <img src="Assets/images/chef-neha-mishra.png" alt="Chef Neha" width="250">
+                <h3>Chef Neha Mishra</h3>
+                <h4>Head Chef</h4>
+                <p>15+ years of experience in making Continental and fusion dishes</p>
+            </article>
+        </section>
+    </main>
+    <hr>
+
+    <footer id="footer">
+        <section id="quick-links">
+            <h3>Quick links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </section>
+        <hr>
+
+        <section id="payment-method">
+            <h3>Payment method</h3>
+            <img src="Assets/Visa.webp" alt="Visa" width="60">
+            <img src="Assets/images/mastercard_PNG23.png" alt="Mastercard" width="60">
+            <img src="Assets/images/paytm-logo-png_seeklogo-501241.png" alt="Paytm" width="60">
+        </section>
+        <hr>
+
+        <p>2026 BiteBox. All rights reserved.</p>
+        <a href="#header">Back to top</a>
+    </footer>
+</body>
+
+</html>
